@@ -1,0 +1,860 @@
+{
+ "aito": [
+  "m5",
+  "m7",
+  "m9"
+ ],
+ "amberauto": [
+  "a5"
+ ],
+ "avatr": [
+  "07",
+  "11",
+  "12"
+ ],
+ "baic": [
+  "bj40",
+  "bj60",
+  "eu5",
+  "u5-plus",
+  "u5_plus_cng",
+  "x35",
+  "x55",
+  "x7",
+  "x75",
+  "x7_2"
+ ],
+ "belgee": [
+  "s50",
+  "x50",
+  "x50-plus",
+  "x70",
+  "x70-i"
+ ],
+ "brilliance": [
+  "h230-hatchback",
+  "h230-sedan",
+  "h530",
+  "v3",
+  "v5",
+  "v5-15t"
+ ],
+ "byd": [
+  "fangchengbao-leopard-5",
+  "han",
+  "qin-plus",
+  "song-pro",
+  "tang",
+  "yuan-plus"
+ ],
+ "changan": [
+  "alsvin",
+  "alsvin-v7",
+  "cs35",
+  "cs35-max",
+  "cs35plus",
+  "cs35plus-new",
+  "cs55",
+  "cs55plus",
+  "cs75",
+  "cs75-pro",
+  "cs75_plus_4",
+  "cs75fl",
+  "cs75plus",
+  "cs85-coupe",
+  "cs95",
+  "cs95-new",
+  "cs95-plus",
+  "deepal-g318",
+  "eado",
+  "eadoplus",
+  "hunter-plus",
+  "lamore",
+  "raeton",
+  "raeton-plus",
+  "uni-k",
+  "uni-k-idd",
+  "uni-l",
+  "uni-s",
+  "uni-s-new",
+  "uni-t",
+  "uni-v"
+ ],
+ "chery": [
+  "arrizo-7",
+  "arrizo-8",
+  "bonus",
+  "bonus-3",
+  "chery_tiggo_7l",
+  "explore-06",
+  "indis",
+  "m11-hatchback",
+  "m11-sedan",
+  "tiggo",
+  "tiggo-2",
+  "tiggo-3",
+  "tiggo-4-pro",
+  "tiggo-5",
+  "tiggo-7-pro",
+  "tiggo-7-pro-e",
+  "tiggo-7-pro-max",
+  "tiggo-7-pro-max-old",
+  "tiggo-7pro-plug-in-hybrid",
+  "tiggo-8-new",
+  "tiggo-8-pro",
+  "tiggo-8-pro-e",
+  "tiggo-8-pro-max",
+  "tiggo-8-pro-max-new",
+  "tiggo-8-pro-plug-in-hybrid",
+  "tiggo-9",
+  "tiggo4",
+  "tiggo7",
+  "tiggo8",
+  "very"
+ ],
+ "cheryexeed": [
+  "lx",
+  "lx-new",
+  "rx",
+  "txl",
+  "txl-new",
+  "vx",
+  "vx-new"
+ ],
+ "chevrolet": [
+  "aveo-4d",
+  "aveo-5d",
+  "captiva",
+  "cobalt",
+  "cruze-hatchback2013",
+  "cruze-universal",
+  "cruze2013",
+  "nexia",
+  "niva",
+  "orlando2013",
+  "spark"
+ ],
+ "citroen": [
+  "berlingo",
+  "berlingo-multispace",
+  "c3-aircross",
+  "c4-aircross",
+  "c4-grand-picasso",
+  "c4-hb",
+  "c4-picasso",
+  "c4-sedan",
+  "c5",
+  "c5-aircross",
+  "c5_x",
+  "celysee",
+  "ds3",
+  "ds4",
+  "jumpy",
+  "spacetourer-xl-restyling"
+ ],
+ "dacia": [
+  "bigster"
+ ],
+ "daewoo": [
+  "matiz-old",
+  "nexia-old"
+ ],
+ "datsun": [
+  "mi-do",
+  "on-do"
+ ],
+ "dayun": [
+  "dayun-yuanzi-m1",
+  "dayun-yuehu"
+ ],
+ "deepal": [
+  "g318"
+ ],
+ "dongfeng": [
+  "580",
+  "aeolus-huge",
+  "aeolus-shine-max",
+  "ax7",
+  "captain-t",
+  "df6",
+  "dfsk-500",
+  "dfsk-ix5",
+  "dfsk-ix7",
+  "dongfeng-aeolus-ax7-pius",
+  "fukang-es600",
+  "h30-cross",
+  "mage",
+  "s30",
+  "shine-max"
+ ],
+ "dw-hower": [
+  "dw-hover-h3",
+  "dw-hower-h5"
+ ],
+ "eonyx": [
+  "eonyx-city-m2"
+ ],
+ "evolute": [
+  "i-jet",
+  "i-joy",
+  "i-pro",
+  "i-sky",
+  "i-sky-city-edition",
+  "i-space",
+  "i-space-new",
+  "i-van"
+ ],
+ "exlanix": [
+  "es",
+  "et"
+ ],
+ "faw": [
+  "bestune-b70",
+  "bestune-b70-new",
+  "bestune-t55",
+  "bestune-t77",
+  "bestune-t90",
+  "bestune-t99",
+  "bestune_m9",
+  "besturn-b30",
+  "besturn-b30-old",
+  "besturn-x40",
+  "besturn-x80",
+  "d60",
+  "oley"
+ ],
+ "ford": [
+  "ecosport",
+  "explorer",
+  "fiesta",
+  "fiesta-hatchback",
+  "focus-hatchback",
+  "focus-sedan",
+  "focus-universal",
+  "kuga",
+  "mondeo",
+  "tourneo-custom-restyling"
+ ],
+ "forthing": [
+  "forthing",
+  "m7",
+  "t5-hev",
+  "yacht"
+ ],
+ "foton": [
+  "sauvana",
+  "tunland",
+  "tunland-g7",
+  "view"
+ ],
+ "gac": [
+  "aion-v",
+  "empow",
+  "gn8",
+  "gs3",
+  "gs4",
+  "gs4-max",
+  "gs5",
+  "gs8",
+  "gs8-ii",
+  "m8",
+  "s7",
+  "trumpchi-s9"
+ ],
+ "geely": [
+  "atlas",
+  "atlas-pro",
+  "cityray",
+  "coolray",
+  "emgrand",
+  "emgrand-7",
+  "emgrand-cross",
+  "emgrand-ec7-hatchback",
+  "emgrand-ec7-sedan",
+  "emgrand-gs",
+  "emgrand-gt",
+  "emgrand-x7",
+  "galaxy-l7",
+  "gc6",
+  "geely-ex5",
+  "geely-ex5-em-i",
+  "icon",
+  "knewstar",
+  "mk-cross",
+  "monjaro",
+  "new-tugella",
+  "new_coolray",
+  "okavango",
+  "preface"
+ ],
+ "great-wall": [
+  "great-wall-poer-new",
+  "hover-h3",
+  "hover-h5",
+  "hover-h6",
+  "hover-m2",
+  "hover-m4",
+  "poer",
+  "poer-kingkong",
+  "wingle5",
+  "wingle7"
+ ],
+ "haima": [
+  "7x",
+  "8s"
+ ],
+ "haval": [
+  "bigdog",
+  "dargo",
+  "dargo-x",
+  "f7",
+  "f7-1r",
+  "f7x",
+  "f7x-1r",
+  "gwm-poer",
+  "h2",
+  "h3",
+  "h5",
+  "h5-new",
+  "h6",
+  "h6-2r",
+  "h6-coupe",
+  "h8",
+  "h9",
+  "h9-1r",
+  "haval-h7",
+  "jolion",
+  "jolion-1",
+  "m6",
+  "phev_h6"
+ ],
+ "hawtai": [
+  "boliger",
+  "laville"
+ ],
+ "honda": [
+  "accord",
+  "civic4d",
+  "civic5d",
+  "cr-v",
+  "crosstour",
+  "pilot"
+ ],
+ "hongqi": [
+  "e-hs9",
+  "h5",
+  "h6",
+  "h9",
+  "hq9",
+  "hs3",
+  "hs5",
+  "hs7",
+  "new-hs5",
+  "new-hs7"
+ ],
+ "hyundai": [
+  "creta",
+  "creta-old",
+  "creta-old-old",
+  "custin",
+  "elantra",
+  "elantra-old",
+  "equus",
+  "genesis",
+  "grandsantafe",
+  "i30",
+  "i30n",
+  "i40-sedan",
+  "i40-universal",
+  "ix35",
+  "mufasa",
+  "newsonata",
+  "palisade",
+  "palisade-2",
+  "santa-fe",
+  "santafe-4r",
+  "santafe-old-3r",
+  "santafe-old-4",
+  "santafe-premium",
+  "solaris",
+  "solaris-old",
+  "solaris-old-old",
+  "sonata-new",
+  "sonata-old",
+  "staria",
+  "tucson",
+  "tucson-n-line",
+  "tucson-old"
+ ],
+ "jac": [
+  "iev7s",
+  "j4",
+  "j7",
+  "js3",
+  "js6",
+  "rf8",
+  "s3",
+  "s5",
+  "s7",
+  "t6",
+  "t8",
+  "t8-pro",
+  "t9"
+ ],
+ "jaecoo": [
+  "j5",
+  "j6",
+  "j7",
+  "j7-new",
+  "j8"
+ ],
+ "jetour": [
+  "dashing",
+  "jetour-x70",
+  "t1",
+  "t2",
+  "x50",
+  "x70_plus",
+  "x90plus"
+ ],
+ "jetta": [
+  "va3",
+  "vs5",
+  "vs7"
+ ],
+ "jmc": [
+  "vigus_work"
+ ],
+ "jmev": [
+  "gse"
+ ],
+ "kaiyi": [
+  "e5",
+  "kaiyi-x3-pro",
+  "kaiyi-x7-kunlun",
+  "x3"
+ ],
+ "kia": [
+  "carnival",
+  "ceed",
+  "ceed-sw-new",
+  "cerato",
+  "k-9",
+  "k5",
+  "mohave",
+  "picanto",
+  "rio",
+  "rio-x",
+  "seltos",
+  "sorento",
+  "soul",
+  "sportage-new",
+  "stinger"
+ ],
+ "li-auto": [
+  "i8",
+  "l6",
+  "l7",
+  "l8",
+  "l9",
+  "mega"
+ ],
+ "lifan": [
+  "cebrium",
+  "celliya",
+  "murman",
+  "myway",
+  "smily",
+  "solano",
+  "x50",
+  "x60",
+  "x70",
+  "x80"
+ ],
+ "livan": [
+  "s6-pro",
+  "x3-pro",
+  "x6-pro"
+ ],
+ "lynk-co": [
+  "05",
+  "06",
+  "08",
+  "09",
+  "900"
+ ],
+ "m-hero": [
+  "i"
+ ],
+ "mazda": [
+  "2",
+  "3-hatchback",
+  "3-sedan",
+  "6-sedan",
+  "cx-30",
+  "cx-5",
+  "cx-9",
+  "mazda-3-hatchback",
+  "new-3-sedan"
+ ],
+ "mg": [
+  "5",
+  "6",
+  "7",
+  "one"
+ ],
+ "mitsubishi": [
+  "asx",
+  "asx-old",
+  "eclipse-cross",
+  "l200",
+  "lancer-x-sedan",
+  "outlander",
+  "outlander-7seats",
+  "pajero",
+  "pajero-sport",
+  "pajero-sport-old"
+ ],
+ "moskvich": [
+  "3",
+  "3e",
+  "6",
+  "8",
+  "m70",
+  "m90"
+ ],
+ "nissan": [
+  "almera",
+  "gt-r",
+  "juke",
+  "murano",
+  "pathfinder",
+  "patrol",
+  "qashqai",
+  "sentra",
+  "teana",
+  "terrano",
+  "tiida",
+  "x-trail"
+ ],
+ "omoda": [
+  "c5",
+  "c5-new",
+  "c7",
+  "e5",
+  "omoda-c5-restyle",
+  "s5",
+  "s5_gt"
+ ],
+ "opel": [
+  "antara",
+  "astra-3dr",
+  "astra-family-hatchback",
+  "astra-family-sedan",
+  "astra-family-universal",
+  "astra-hb",
+  "astra-sedan",
+  "astra-wagon",
+  "combo-cargo",
+  "combo-life",
+  "crossland",
+  "grandlandx",
+  "mokka",
+  "vivaro",
+  "zafira-life"
+ ],
+ "ora": [
+  "03",
+  "03-gt"
+ ],
+ "oting": [
+  "paladin"
+ ],
+ "peugeot": [
+  "2008",
+  "3008",
+  "3008-old",
+  "301",
+  "308",
+  "4008",
+  "408",
+  "408x",
+  "5008",
+  "5008-old",
+  "508",
+  "partner-tepee-combi",
+  "partner_crossway",
+  "traveller"
+ ],
+ "ravon": [
+  "gentra",
+  "matiz",
+  "nexia",
+  "r2",
+  "r4"
+ ],
+ "renault": [
+  "arkana",
+  "dokker",
+  "dokker-stepway",
+  "dokker-van",
+  "duster",
+  "duster-old",
+  "express-ll",
+  "fluence",
+  "kaptur",
+  "koleos",
+  "logan",
+  "logan-stepway",
+  "megane-hatchback",
+  "sandero",
+  "sandero-stepway"
+ ],
+ "rising": [
+  "f7",
+  "r7"
+ ],
+ "rox": [
+  "01"
+ ],
+ "seres": [
+  "m5",
+  "m7"
+ ],
+ "skoda": [
+  "karog",
+  "kodiaq",
+  "kodiaq-scout",
+  "octavia",
+  "octavia-2019",
+  "octavia-combi",
+  "octavia-rs",
+  "octavia-scout",
+  "rapid",
+  "rapid-old",
+  "superb",
+  "superb-combi",
+  "superb-combi-old",
+  "superb-old",
+  "yeti"
+ ],
+ "skywell": [
+  "et5",
+  "ht-i"
+ ],
+ "solaris": [
+  "hc",
+  "hs",
+  "krs",
+  "krx"
+ ],
+ "sollers": [
+  "sp7",
+  "st6",
+  "st8",
+  "st9"
+ ],
+ "soueast": [
+  "dx5",
+  "dx8s",
+  "s07",
+  "s09"
+ ],
+ "ssangyong": [
+  "actyon",
+  "kyron",
+  "ssangyong-korando",
+  "ssangyong-rexton",
+  "ssangyong-tivoli",
+  "ssangyong-torres",
+  "tivoli",
+  "xlv"
+ ],
+ "suzuki": [
+  "grand-vitara-3d",
+  "grand-vitara-5d",
+  "jimny-fl",
+  "new-vitara",
+  "newjimny-fl",
+  "sx-4",
+  "vitara-s"
+ ],
+ "swm": [
+  "g01",
+  "g01f",
+  "g05-pro"
+ ],
+ "tank": [
+  "300",
+  "400",
+  "500",
+  "700"
+ ],
+ "tenet": [
+  "t4",
+  "t4l",
+  "t7",
+  "t8"
+ ],
+ "toyota": [
+  "alphard",
+  "auris",
+  "c-hr",
+  "c-hr-na-market",
+  "camry",
+  "camry-old",
+  "corolla",
+  "corolla-cross",
+  "fortuner",
+  "fortuner-old",
+  "hiace",
+  "highlander",
+  "highlander-old",
+  "hilux",
+  "hilux-old",
+  "land-cruiser-200",
+  "land-cruiser-300",
+  "land-cruiser-prado",
+  "land-cruiser-prado-old",
+  "prius",
+  "rav4",
+  "rav4-g6",
+  "rav4-old",
+  "venza",
+  "verso"
+ ],
+ "uaz": [
+  "hunter",
+  "hunter_exp",
+  "patriot",
+  "patriot-pickup",
+  "sgr-expedition"
+ ],
+ "umo": [
+  "5"
+ ],
+ "vaz": [
+  "4x4-urban",
+  "4x4-urban-5dr",
+  "granta-driveactive-liftback",
+  "granta-hatchback",
+  "granta-liftbek",
+  "granta-sport",
+  "granta-sport-driveactive",
+  "granta-sport-liftback",
+  "granta-sportline",
+  "granta-sportline-liftback",
+  "granta-universal",
+  "iskra",
+  "kalina-cross",
+  "lada-bronto",
+  "lada-granta-cross",
+  "lada-granta-driveactive",
+  "lada-granta-sedan",
+  "lada-iskra-sedan",
+  "lada-iskra-sw",
+  "lada-iskra-sw-cross",
+  "lada-kalina-hatchback",
+  "lada-kalina-sport",
+  "lada-kalina-universal",
+  "lada-largus-furgon",
+  "lada-largus-u5",
+  "lada-largus-u7",
+  "lada-legend-5dr",
+  "lada-niva-sport",
+  "lada-priora-sedan",
+  "largus-cross",
+  "largus-cross-cng",
+  "largus-cross5",
+  "largus-cross7",
+  "largus-furgon",
+  "largus-furgon-cng",
+  "largus-sw-cng",
+  "largus-universal",
+  "legend-3dr",
+  "niva",
+  "niva-offroad",
+  "niva-travel",
+  "vesta-cng",
+  "vesta-cross",
+  "vesta-sedan",
+  "vesta-sport",
+  "vesta-sportline",
+  "vesta-sw",
+  "vesta-sw-cross",
+  "vesta-sw-sportline",
+  "vesta_aura",
+  "xross_5"
+ ],
+ "venucia": [
+  "d60-plus",
+  "v-online"
+ ],
+ "vgv": [
+  "s6",
+  "u70-pro",
+  "u75-plus"
+ ],
+ "volga": [
+  "c-50",
+  "k40",
+  "k50"
+ ],
+ "volkswagen": [
+  "amarok",
+  "arteon",
+  "golf",
+  "golf-new",
+  "jetta",
+  "jetta-old",
+  "passat",
+  "passat-alltrack",
+  "passat-cc",
+  "passat-variant",
+  "passat_old",
+  "polo",
+  "polo-2019",
+  "taos",
+  "teramont",
+  "tiguan",
+  "tiguan-old",
+  "touareg"
+ ],
+ "vortex": [
+  "tingo",
+  "tingo-fl"
+ ],
+ "voyah": [
+  "dream",
+  "free",
+  "free-sport-edition",
+  "free-sport-plus",
+  "passion"
+ ],
+ "wey": [
+  "05",
+  "07",
+  "coffee-01"
+ ],
+ "xcite": [
+  "x-cross-7",
+  "x-cross-8"
+ ],
+ "xiaomi": [
+  "xiaomi",
+  "xiaomi-su-7",
+  "xiaomi-su-7-ultra"
+ ],
+ "zeekr": [
+  "001",
+  "007",
+  "009",
+  "7x",
+  "x"
+ ],
+ "zotye": [
+  "coupa",
+  "t600",
+  "z300"
+ ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автосалон «Центральный» — редизайн · обзор проекта</title>
+  <meta name="description" content="Редизайн saloncentr.ru на основе конкурентной разведки: новый сайт, клиентский отчёт и SEO-структура каталога.">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    :root{--brand:#b71c1c;--brand2:#f0474e;--ink:#141414;--muted:#8a8580;--mutedl:#b9b3ac;--line:rgba(255,255,255,.1)}
+    body{font-family:'Inter',system-ui,sans-serif;background:var(--ink);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:1000px;margin:0 auto;padding:0 1.5rem}
+    h1,h2{font-family:'Unbounded',sans-serif;letter-spacing:-.02em;line-height:1.05}
+    .accent{color:var(--brand2)}
+    header{padding:6rem 0 3rem;text-align:center;background:radial-gradient(900px 500px at 70% 10%,rgba(183,28,28,.3),transparent 60%)}
+    .eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--brand2);font-weight:600;margin-bottom:1.2rem}
+    h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1rem}
+    header p{color:var(--mutedl);max-width:48ch;margin:0 auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;padding:2rem 0 4rem}
+    .card{display:block;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:1.8rem;transition:transform .3s cubic-bezier(.16,1,.3,1),border-color .3s,background .3s}
+    .card:hover{transform:translateY(-6px);border-color:var(--brand2);background:rgba(255,255,255,.07)}
+    .card .tag{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brand2);font-weight:600}
+    .card h2{font-size:1.25rem;margin:.6rem 0 .5rem;font-family:'Unbounded'}
+    .card p{font-size:.9rem;color:var(--mutedl)}
+    .card .go{margin-top:1rem;color:#fff;font-weight:600;font-size:.9rem}
+    .full{grid-column:1/-1;border-color:rgba(183,28,28,.5);background:linear-gradient(135deg,rgba(183,28,28,.18),rgba(255,255,255,.03))}
+    .docs{border-top:1px solid var(--line);padding:2.5rem 0 1.5rem}
+    .docs h2{font-size:1rem;color:var(--muted);font-family:'Inter';font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem}
+    .docs ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.5rem}
+    .docs a{color:var(--mutedl);font-size:.9rem;padding:.5rem .2rem;display:block;transition:color .2s}
+    .docs a:hover{color:#fff}
+    footer{padding:2rem 0 4rem;color:var(--muted);font-size:.78rem;text-align:center;border-top:1px solid var(--line)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Website Intelligence · обзор проекта</p>
+      <h1>Автосалон <span class="accent">«Центральный»</span><br>редизайн на данных</h1>
+      <p>Конкурентная разведка ниши автодилеров Москвы → новый премиум-сайт, клиентский отчёт и SEO-структура каталога.</p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="grid">
+      <a class="card full" href="site/index.html">
+        <span class="tag">Главный результат</span>
+        <h2>🚗 Новый сайт (демо)</h2>
+        <p>Премиальный one-page лендинг: scroll-анимации (GSAP), trust-блок цифрами, секция «Авто из Китая», подбор авто и форма заявки. Бренд-красный на тёмной премиум-подаче.</p>
+        <div class="go">Открыть сайт →</div>
+      </a>
+      <a class="card" href="competitive-analysis.html">
+        <span class="tag">Клиентский документ</span>
+        <h2>📊 Конкурентный анализ</h2>
+        <p>PDF-ready отчёт: профили топ-5 конкурентов, оценки по 8 критериям, паттерны лидеров, рекомендации по дизайну.</p>
+        <div class="go">Открыть отчёт →</div>
+      </a>
+      <a class="card" href="research/02c-catalog-architecture.md">
+        <span class="tag">SEO</span>
+        <h2>🗂️ Структура каталога</h2>
+        <p>Семантическое ядро (9 582 фразы, 782 посадочные), hub-and-spoke структура, перелинковка по весу частот, гео-контент.</p>
+        <div class="go">Смотреть →</div>
+      </a>
+    </div>
+
+    <div class="docs">
+      <h2>Все материалы ресёрча</h2>
+      <ul>
+        <li><a href="research/01-client-brand.md">01 · Бренд клиента</a></li>
+        <li><a href="research/02-competitor-analysis.md">02 · Анализ конкурентов</a></li>
+        <li><a href="research/02b-semantic-core.md">02b · Семантическое ядро</a></li>
+        <li><a href="research/02c-catalog-architecture.md">02c · Архитектура каталога</a></li>
+        <li><a href="research/03-build-brief.md">03 · Build Brief</a></li>
+        <li><a href="research/04-quality-audit.md">04 · Quality Audit</a></li>
+        <li><a href="seo/README.md">SEO-пайплайн (seo/)</a></li>
+        <li><a href="README.md">README проекта</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>Сделано навыком Website Intelligence · демо-редизайн saloncentr.ru · 2026</footer>
+</body>
+</html>

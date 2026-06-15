@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saloncentr.ru/sitemap.xml

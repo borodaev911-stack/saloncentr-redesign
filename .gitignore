@@ -1,0 +1,5 @@
+.DS_Store
+**/.DS_Store
+seo/_*.json
+*.log
+/tmp/

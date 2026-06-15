@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автосалон «Центральный» — новые авто, с пробегом и из Китая в Москве</title>
+  <meta name="description" content="Автосалон «Центральный» на Дмитровском шоссе — 23 года продаём авто честно: новые, с пробегом и из Китая. Кредит от 3.5%, взнос от 0%, трейд-ин, диагностика по 38 пунктам. +7 (495) 182-31-35.">
+  <link rel="canonical" href="https://saloncentr.ru/">
+  <meta name="theme-color" content="#141414">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Автосалон «Центральный»">
+  <meta property="og:title" content="Автосалон «Центральный» — новые авто, с пробегом и из Китая в Москве">
+  <meta property="og:description" content="23 года продаём авто честно. Кредит от 3.5%, трейд-ин, диагностика по 38 пунктам.">
+  <meta property="og:image" content="assets/og-image.jpg"><!-- TODO: og image 1200x630 -->
+  <meta property="og:url" content="https://saloncentr.ru/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Schema: AutoDealer -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "Автосалон «Центральный»",
+    "url": "https://saloncentr.ru/",
+    "telephone": "+74951823135",
+    "image": "https://saloncentr.ru/site/assets/og-image.jpg",
+    "address": { "@type": "PostalAddress", "streetAddress": "Дмитровское шоссе", "addressLocality": "Москва", "addressCountry": "RU" },
+    "openingHours": "Mo-Su 09:00-21:00",
+    "priceRange": "₽₽",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "850" }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="wrap nav">
+      <a href="#" class="logo" aria-label="Автосалон Центральный — на главную">
+        <span class="mark">Ц</span>
+        <span>Центральный<small>Автосалон · 23 года</small></span>
+      </a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#select">Подбор</a></li>
+          <li><a href="#china">Авто из Китая</a></li>
+          <li><a href="#offers">Спецпредложения</a></li>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#why">Почему мы</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a href="tel:+74951823135" class="nav-phone">+7 (495) 182-31-35</a>
+        <a href="#cta" class="btn btn-primary">Подобрать авто</a>
+        <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Москва · Дмитровское шоссе</p>
+        <h1>Ваш автомобиль уже здесь — <span class="accent">новый, с пробегом или из Китая</span></h1>
+        <p class="lead">23 года продаём авто честно: диагностика по 38 пунктам и кредит от 3.5%.</p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-primary">Подобрать авто →</a>
+          <a href="#credit" class="btn btn-ghost">Рассчитать кредит</a>
+        </div>
+        <div class="trust">
+          <div class="item"><span class="num" data-count="23">0</span><span class="lbl">года работы</span></div>
+          <div class="item"><span class="num" data-count="38">0</span><span class="lbl">пунктов диагностики</span></div>
+          <div class="item"><span class="num">от <span class="accent" data-count="3.5">0</span>%</span><span class="lbl">ставка по кредиту</span></div>
+          <div class="item"><span class="num"><span class="accent" data-count="0">0</span>%</span><span class="lbl">первый взнос</span></div>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <!-- 3D SCROLL ASSET HERE — рекомендуемый размер 800×800px, прозрачный фон, вращение авто по скроллу (см. scroll-stop-builder) -->
+        <div class="asset-placeholder">
+          <div class="ph-car">🚗</div>
+          <small>Место под 3D scroll-asset · 800×800</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SELECTOR ===== -->
+  <section class="section light" id="select">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Быстрый подбор</p>
+        <h2>Найдём ваш автомобиль за минуту</h2>
+        <p>Выберите параметры — подберём модели в наличии и рассчитаем кредит.</p>
+      </div>
+      <form class="selector reveal" onsubmit="return false;">
+        <div class="field">
+          <label for="brand">Марка</label>
+          <select id="brand"><option>Любая</option><option>Haval</option><option>Chery</option><option>Geely</option><option>Changan</option><option>BYD</option><option>Toyota</option><option>Kia</option></select>
+        </div>
+        <div class="field">
+          <label for="body">Тип кузова</label>
+          <select id="body"><option>Любой</option><option>Кроссовер / SUV</option><option>Седан</option><option>Хэтчбек</option><option>Внедорожник</option></select>
+        </div>
+        <div class="field">
+          <label for="budget">Бюджет, до</label>
+          <select id="budget"><option>Без ограничений</option><option>1 500 000 ₽</option><option>2 500 000 ₽</option><option>3 500 000 ₽</option><option>5 000 000 ₽</option></select>
+        </div>
+        <button class="btn btn-dark" type="submit">Показать авто</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== CHINA CARS ===== -->
+  <section class="section china" id="china">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Тренд рынка 2026</p>
+        <h2>Авто из Китая — <span class="accent">в наличии и на заказ</span></h2>
+        <p>Официальные поставки, гарантия, сервис. Самые популярные марки — у нас на площадке.</p>
+      </div>
+      <div class="brand-grid reveal">
+        <div class="brand-card"><img src="https://cdn.saloncentr.ru/uploads/brand/logo/s42x42_haval_1644498990.png" alt="Логотип Haval" loading="lazy" onerror="this.style.display='none'"><span>Haval</span></div>
+        <div class="brand-card"><img src="https://cdn.saloncentr.ru/uploads/brand/logo/s42x42_chery_1644498723.png" alt="Логотип Chery" loading="lazy" onerror="this.style.display='none'"><span>Chery</span></div>
+        <div class="brand-card"><img src="https://cdn.saloncentr.ru/uploads/brand/logo/s42x42_changan_1644498990.png" alt="Логотип Changan" loading="lazy" onerror="this.style.display='none'"><span>Changan</span></div>
+        <div class="brand-card"><img src="https://cdn.saloncentr.ru/uploads/brand/logo/s42x42_byd1_1656349758.png" alt="Логотип BYD" loading="lazy" onerror="this.style.display='none'"><span>BYD</span></div>
+        <div class="brand-card"><img src="https://cdn.saloncentr.ru/uploads/brand/logo/s42x42_baic_1681985348.png" alt="Логотип BAIC" loading="lazy" onerror="this.style.display='none'"><span>BAIC</span></div>
+        <div class="brand-card"><img src="https://cdn.saloncentr.ru/uploads/brand/logo/s42x42_avatr-logo_1703690548.png" alt="Логотип Avatr" loading="lazy" onerror="this.style.display='none'"><span>Avatr</span></div>
+        <div class="brand-card"><span>Geely</span></div>
+        <div class="brand-card"><span>JETOUR</span></div>
+        <div class="brand-card"><span>Omoda</span></div>
+        <div class="brand-card"><span>EXEED</span></div>
+        <div class="brand-card"><span>GAC</span></div>
+        <div class="brand-card"><span>Tenet</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFERS ===== -->
+  <section class="section" id="offers">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Спецпредложения</p>
+        <h2>Выгода в трейд-ин и кредит</h2>
+        <p>Реальная цена с учётом скидок. Бесплатный резерв на 24 часа.</p>
+      </div>
+      <div class="offers">
+        <article class="offer reveal">
+          <div class="media"><span class="badge">Трейд-ин −30 000 ₽</span>Haval Jolion</div>
+          <div class="body">
+            <h3>Haval Jolion 1.5 Робот</h3>
+            <p class="specs">2022 · 45 км · Робот · Полный привод · Рейтинг 4.9</p>
+            <div class="price"><span class="now">1 565 000 ₽</span><span class="old">1 645 000 ₽</span></div>
+            <p class="benefit">от 21 353 ₽/мес · выгода до 80 000 ₽</p>
+          </div>
+        </article>
+        <article class="offer reveal">
+          <div class="media"><span class="badge">Кредит −50 000 ₽</span>Chery Tiggo</div>
+          <div class="body">
+            <h3>Chery Tiggo 7 Pro Max</h3>
+            <p class="specs">Новый · Вариатор · Передний привод · В наличии</p>
+            <div class="price"><span class="now">2 690 000 ₽</span><span class="old">2 790 000 ₽</span></div>
+            <p class="benefit">от 34 900 ₽/мес · взнос от 0%</p>
+          </div>
+        </article>
+        <article class="offer reveal">
+          <div class="media"><span class="badge">Госпрограмма</span>Geely Monjaro</div>
+          <div class="body">
+            <h3>Geely Monjaro 2.0T</h3>
+            <p class="specs">Новый · Автомат · Полный привод · В наличии</p>
+            <div class="price"><span class="now">3 990 000 ₽</span><span class="old">4 150 000 ₽</span></div>
+            <p class="benefit">от 49 800 ₽/мес · резерв 24 часа</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section china" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Услуги</p>
+        <h2>Всё для покупки авто — в одном месте</h2>
+      </div>
+      <div class="services reveal">
+        <div class="service"><div class="ico">🚘</div><h3>Новые авто</h3><p>Десятки марок в наличии и на заказ.</p></div>
+        <div class="service"><div class="ico">🔑</div><h3>С пробегом</h3><p>Диагностика по 38 пунктам, рейтинг состояния.</p></div>
+        <div class="service" id="credit"><div class="ico">💳</div><h3>Автокредит</h3><p>От 3.5%, до 5 лет, первый взнос от 0%.</p></div>
+        <div class="service"><div class="ico">🔄</div><h3>Трейд-ин</h3><p>Обмен вашего авто в счёт нового с выгодой.</p></div>
+        <div class="service"><div class="ico">💰</div><h3>Выкуп авто</h3><p>Честная оценка и деньги в день обращения.</p></div>
+        <div class="service"><div class="ico">🚕</div><h3>Такси в кредит</h3><p>Авто для работы в такси на выгодных условиях.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section light" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Почему «Центральный»</p>
+        <h2>Доверие, подкреплённое цифрами</h2>
+      </div>
+      <div class="why-grid reveal">
+        <div class="why-card"><div class="big">23</div><h3>года на рынке</h3><p>Работаем с 2003 года на Дмитровском шоссе в Москве.</p></div>
+        <div class="why-card"><div class="big">38</div><h3>пунктов диагностики</h3><p>Каждое авто с пробегом проверяется и получает рейтинг состояния.</p></div>
+        <div class="why-card"><div class="big">3.5%</div><h3>ставка от</h3><p>Госпрограммы, рассрочка и первый взнос от 0%.</p></div>
+        <div class="why-card"><div class="big">24ч</div><h3>бесплатный резерв</h3><p>Забронируйте понравившийся автомобиль без оплаты.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Отзывы</p>
+        <h2>Что говорят покупатели</h2>
+      </div>
+      <div class="reviews reveal">
+        <div class="review"><div class="stars">★★★★★</div><p>«Брал Haval в трейд-ин. Оценили мой старый честно, по кредиту одобрили быстро. Резерв реально бесплатный.»</p><div class="who">Андрей М.</div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Диагностика по 38 пунктам — показали всё по машине с пробегом. Купил без сюрпризов.»</p><div class="who">Ирина С.</div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>«Большой выбор китайских марок, помогли подобрать по бюджету. 23 года на рынке — чувствуется.»</p><div class="who">Дмитрий К.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / FORM ===== -->
+  <section class="section cta-final" id="cta">
+    <div class="wrap">
+      <p class="eyebrow">Оставьте заявку</p>
+      <h2 style="font-size:clamp(1.9rem,4vw,3rem);margin:1rem 0">Подберём авто и одобрим кредит</h2>
+      <p style="color:var(--muted-light)">Перезвоним в течение 15 минут и забронируем авто на 24 часа бесплатно.</p>
+      <form class="lead-form" action="#" method="post" onsubmit="return false;">
+        <input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" aria-label="Телефон" required>
+        <button class="btn btn-primary" type="submit">Отправить заявку</button>
+      </form>
+      <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности. <!-- TODO: ссылка на политику + endpoint формы --></p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="logo" style="margin-bottom:1rem"><span class="mark">Ц</span><span>Центральный<small>Автосалон · 23 года</small></span></a>
+          <p>Продаём новые, с пробегом и китайские автомобили в Москве с 2003 года. Кредит, трейд-ин, выкуп.</p>
+        </div>
+        <div>
+          <h4>Каталог</h4>
+          <a href="#china">Авто из Китая</a><br><a href="#offers">Спецпредложения</a><br><a href="#services">С пробегом</a><br><a href="#credit">Автокредит</a>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <a href="tel:+74951823135">+7 (495) 182-31-35</a>
+          <p>Москва, Дмитровское шоссе</p>
+          <p>Ежедневно 9:00–21:00</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2003–2026 Автосалон «Центральный»</span>
+        <span>Цены не являются публичной офертой</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

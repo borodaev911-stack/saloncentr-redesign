@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конкурентный анализ — Автосалон «Центральный»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ink: #0a0a0a;
+            --paper: #f6f4f0;
+            --accent: #c45d3e;
+            --accent-light: #e8a48e;
+            --muted: #8a8580;
+            --divider: #d6d2cc;
+            --card: #fffefa;
+            --shadow: rgba(10, 10, 10, 0.06);
+            --brand: #b71c1c;
+        }
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 9999;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
+
+        header { padding: 6rem 0 3rem; text-align: center; position: relative; }
+        header::before {
+            content: ''; position: absolute; top: 0; left: 50%;
+            transform: translateX(-50%); width: 1px; height: 80px;
+            background: linear-gradient(to bottom, transparent, var(--accent));
+        }
+        .eyebrow {
+            font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase;
+            color: var(--accent); font-weight: 500; margin-bottom: 1.5rem;
+        }
+        .badge {
+            display: inline-block; font-size: 0.65rem; letter-spacing: 0.15em;
+            text-transform: uppercase; padding: 0.4rem 1rem; border-radius: 100px;
+            background: var(--brand); color: #fff; font-weight: 600; margin-bottom: 1.5rem;
+        }
+        h1 {
+            font-family: 'Instrument Serif', serif;
+            font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 400;
+            line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.2rem;
+        }
+        h1 em { color: var(--accent); font-style: italic; }
+        .subtitle { font-size: 1.05rem; color: var(--muted); max-width: 560px; margin: 0 auto; line-height: 1.7; }
+        .meta-line { margin-top: 1.5rem; font-size: 0.8rem; color: var(--muted); letter-spacing: 0.05em; }
+
+        .divider { width: 60px; height: 1px; background: var(--accent); margin: 3.5rem auto; }
+
+        section { padding-bottom: 1rem; }
+        .section-head { display: flex; align-items: baseline; gap: 1rem; margin: 3rem 0 1.5rem; }
+        .section-num { font-family: 'Instrument Serif', serif; font-size: 2.6rem; color: var(--accent); opacity: 0.3; line-height: 1; }
+        .section-title { font-family: 'Instrument Serif', serif; font-size: 1.9rem; font-weight: 400; }
+
+        .card {
+            background: var(--card); border: 1px solid var(--divider); border-radius: 16px;
+            padding: 2rem 2.2rem; position: relative; overflow: hidden; margin-bottom: 1.25rem;
+            transition: box-shadow 0.3s ease;
+        }
+        .card:hover { box-shadow: 0 12px 40px var(--shadow); }
+        .card::before {
+            content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%;
+            background: linear-gradient(to bottom, var(--accent), var(--accent-light));
+            border-radius: 4px 0 0 4px;
+        }
+        .card.brand-rule::before { background: linear-gradient(to bottom, var(--brand), #f0474e); }
+
+        p { margin-bottom: 0.75rem; color: #3a3835; font-size: 0.95rem; }
+        .lead { font-size: 1.05rem; line-height: 1.8; }
+
+        .comp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+        .comp-name { font-family: 'Instrument Serif', serif; font-size: 1.5rem; }
+        .comp-url { font-size: 0.8rem; color: var(--muted); }
+        .comp-score { font-family: 'Instrument Serif', serif; font-size: 2rem; color: var(--accent); }
+        .comp-score small { font-size: 0.9rem; color: var(--muted); }
+
+        .swatches { display: flex; gap: 0.5rem; margin: 0.75rem 0; flex-wrap: wrap; }
+        .swatch { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--divider); position: relative; }
+        .swatch span { position: absolute; bottom: -1.1rem; left: 50%; transform: translateX(-50%); font-size: 0.55rem; color: var(--muted); white-space: nowrap; }
+
+        .sw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2rem; margin-top: 1.2rem; }
+        .sw-grid h4 { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
+        .bullet-list { list-style: none; }
+        .bullet-list li { display: flex; gap: 0.5rem; margin-bottom: 0.45rem; font-size: 0.88rem; line-height: 1.5; }
+        .bullet-emoji { flex-shrink: 0; }
+
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.82rem; background: var(--card); border-radius: 12px; overflow: hidden; }
+        th, td { padding: 0.7rem 0.6rem; text-align: center; border-bottom: 1px solid var(--divider); }
+        th { background: var(--paper); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+        td:first-child, th:first-child { text-align: left; font-weight: 500; }
+        tr.client td { background: #fdf6f3; font-weight: 600; }
+        .best { color: var(--accent); font-weight: 700; }
+
+        .tag-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+        .tag {
+            font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase;
+            padding: 0.35rem 0.85rem; border-radius: 100px; background: var(--paper);
+            border: 1px solid var(--divider); color: var(--muted); font-weight: 500;
+        }
+        .callout {
+            background: linear-gradient(135deg, #fdf6f3, #fef9f6); border: 1px dashed var(--accent-light);
+            border-radius: 12px; padding: 1.5rem 2rem; margin: 1.25rem 0;
+        }
+        .callout p { color: var(--accent); font-weight: 500; margin: 0; }
+        .callout strong { color: var(--brand); }
+
+        footer { text-align: center; padding: 3rem 0 4rem; border-top: 1px solid var(--divider); margin-top: 3rem; }
+        footer p { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.05em; }
+
+        @media (max-width: 640px) {
+            header { padding: 4rem 0 2rem; }
+            .card { padding: 1.5rem 1.3rem; }
+            .sw-grid { grid-template-columns: 1fr; }
+            table { font-size: 0.7rem; }
+            th, td { padding: 0.5rem 0.35rem; }
+        }
+        @media print {
+            body::after { display: none; }
+            .card { break-inside: avoid; box-shadow: none; }
+            header::before { display: none; }
+            section { break-inside: avoid; }
+            @page { margin: 1.5cm; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <span class="badge">Competitive Analysis</span>
+        <p class="eyebrow">Конкурентная разведка ниши</p>
+        <h1>Автосалон <em>«Центральный»</em></h1>
+        <p class="subtitle">Анализ рынка мультибрендовых автодилеров Москвы и план редизайна сайта saloncentr.ru на основе данных о лидерах ниши — а не догадок.</p>
+        <p class="meta-line">Подготовлено 15 июня 2026 · Источник данных: Firecrawl · 5 конкурентов в глубоком разборе</p>
+    </header>
+
+    <div class="divider"></div>
+
+    <!-- Executive summary -->
+    <section>
+        <div class="section-head"><span class="section-num">01</span><h2 class="section-title">Резюме для руководителя</h2></div>
+        <div class="card brand-rule">
+            <p class="lead">saloncentr.ru — это содержательно сильный, но визуально устаревший сайт. У компании 23 года репутации, честная диагностика б/у авто по 38 пунктам, прозрачные кредитные расчёты (от 3.5%, взнос от 0%) и трейд-ин — то, за что клиенты платят доверием.</p>
+            <p>Однако по сравнению с лидерами ниши (РОЛЬФ, Major, АвтоГЕРМЕС, МАС Моторс) сайт проигрывает в трёх вещах: <strong>современный дизайн</strong>, <strong>доказательства доверия над сгибом</strong> и <strong>понятный путь к действию (CTA)</strong>. Средняя оценка saloncentr — <strong>6.1 из 10</strong> против 7.9–8.6 у лидеров.</p>
+            <p>Хорошая новость: контентная база уже конкурентна. Редизайн не требует менять суть бизнеса — нужно <strong>правильно подать существующие сильные стороны</strong> в премиальном, анимированном интерфейсе с упором на растущую категорию «авто из Китая».</p>
+        </div>
+    </section>
+
+    <!-- Competitor profiles -->
+    <section>
+        <div class="section-head"><span class="section-num">02</span><h2 class="section-title">Профили конкурентов (топ-5)</h2></div>
+
+        <div class="card">
+            <div class="comp-head">
+                <div><div class="comp-name">РОЛЬФ</div><div class="comp-url">rolf.ru</div></div>
+                <div class="comp-score">8.6<small>/10</small></div>
+            </div>
+            <p>«Крупнейший автодилер России», 72+ бренда. Эталон премиальности ниши: дисплейный вариативный шрифт Unbounded + Gotham Pro, холодная графитовая палитра, редакторские блоки и воздух. «Авто из Китая» вынесены отдельным героем.</p>
+            <div class="swatches">
+                <div class="swatch" style="background:#32383c"><span>#32383c</span></div>
+                <div class="swatch" style="background:#aebcc7"><span>#aebcc7</span></div>
+                <div class="swatch" style="background:#cacaca"><span>#cacaca</span></div>
+                <div class="swatch" style="background:#f2f1f6"><span>#f2f1f6</span></div>
+            </div>
+            <div class="sw-grid">
+                <div><h4>Сильные стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">✅</span>Премиальная типографика и воздух</li><li><span class="bullet-emoji">✅</span>Сторителлинг секциями</li><li><span class="bullet-emoji">✅</span>Масштаб как доверие</li></ul></div>
+                <div><h4>Слабые стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">⚠️</span>Тяжёлый сайт, скорость средняя</li><li><span class="bullet-emoji">⚠️</span>Обезличенность из-за масштаба</li></ul></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="comp-head">
+                <div><div class="comp-name">АвтоГЕРМЕС</div><div class="comp-url">avtogermes.ru</div></div>
+                <div class="comp-score">8.1<small>/10</small></div>
+            </div>
+            <p>Официальный дилер с продуманной дизайн-системой (кастомные иконочные шрифты AG). Сине-оранжевая гамма, тёмные секции. Сильный промо-мерчандайзинг по брендам с «выгодой до 1 150 000 ₽» и госпрограммами.</p>
+            <div class="swatches">
+                <div class="swatch" style="background:#005bbb"><span>#005bbb</span></div>
+                <div class="swatch" style="background:#004ecc"><span>#004ecc</span></div>
+                <div class="swatch" style="background:#ff820f"><span>#ff820f</span></div>
+                <div class="swatch" style="background:#05141f"><span>#05141f</span></div>
+            </div>
+            <div class="sw-grid">
+                <div><h4>Сильные стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">✅</span>Выгода в рублях на каждом блоке</li><li><span class="bullet-emoji">✅</span>Единая дизайн-система</li></ul></div>
+                <div><h4>Слабые стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">⚠️</span>Местами перегруз баннерами</li></ul></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="comp-head">
+                <div><div class="comp-name">МАС Моторс <span style="font-size:0.7rem;color:var(--brand)">— ближайший конкурент</span></div><div class="comp-url">masmotors.ru</div></div>
+                <div class="comp-score">8.1<small>/10</small></div>
+            </div>
+            <p>Прямой конкурент с упором на китайские авто. Современные шрифты (YS Text + Roboto Flex), сине-жёлтая гамма. Эталон trust-стека: «кредит 4.9% · одобрение 95% · рассрочка 0% · TRADE-IN · 100+ авто в наличии» — прямо над сгибом.</p>
+            <div class="swatches">
+                <div class="swatch" style="background:#5282ff"><span>#5282ff</span></div>
+                <div class="swatch" style="background:#fac000"><span>#fac000</span></div>
+                <div class="swatch" style="background:#545454"><span>#545454</span></div>
+                <div class="swatch" style="background:#f5f5f5"><span>#f5f5f5</span></div>
+            </div>
+            <div class="sw-grid">
+                <div><h4>Сильные стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">✅</span>Квантифицированное доверие над сгибом</li><li><span class="bullet-emoji">✅</span>Быстрый подбор по типу кузова</li></ul></div>
+                <div><h4>Слабые стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">⚠️</span>Меньше бренд-веса, чем у РОЛЬФ</li></ul></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="comp-head">
+                <div><div class="comp-name">Major Auto</div><div class="comp-url">major-auto.ru</div></div>
+                <div class="comp-score">7.9<small>/10</small></div>
+            </div>
+            <p>Официальный дилер 97+ марок (вкл. мото/квадро/снегоходы) — максимальный ассортимент-«гипермаркет». Параметрический подбор в центре, мультигео Москва/СПб. Контент огромный, но утилитарный.</p>
+            <div class="swatches">
+                <div class="swatch" style="background:#0093e7"><span>#0093e7</span></div>
+                <div class="swatch" style="background:#c4c4c4"><span>#c4c4c4</span></div>
+            </div>
+            <div class="sw-grid">
+                <div><h4>Сильные стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">✅</span>Максимум ассортимента</li><li><span class="bullet-emoji">✅</span>Параметрический подбор</li></ul></div>
+                <div><h4>Слабые стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">⚠️</span>Нет иерархии, давит объёмом</li></ul></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="comp-head">
+                <div><div class="comp-name">АвтоГАНЗА</div><div class="comp-url">autogansa.ru</div></div>
+                <div class="comp-score">6.6<small>/10</small></div>
+            </div>
+            <p>Компактный сайт с упором на кредит: «ГОРЯЧЕЕ ПРЕДЛОЖЕНИЕ!», «ЭКСПРЕСС-КРЕДИТ». Терракотовый акцент, Roboto. Агрессивный оффер — но визуально проще лидеров.</p>
+            <div class="swatches">
+                <div class="swatch" style="background:#d75a31"><span>#d75a31</span></div>
+                <div class="swatch" style="background:#4277b8"><span>#4277b8</span></div>
+                <div class="swatch" style="background:#454546"><span>#454546</span></div>
+            </div>
+            <div class="sw-grid">
+                <div><h4>Сильные стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">✅</span>Чёткий крючок — экспресс-кредит</li></ul></div>
+                <div><h4>Слабые стороны</h4><ul class="bullet-list"><li><span class="bullet-emoji">⚠️</span>Выглядит дёшево, давит оффером</li></ul></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison table -->
+    <section>
+        <div class="section-head"><span class="section-num">03</span><h2 class="section-title">Сравнение по 8 критериям</h2></div>
+        <div style="overflow-x:auto">
+        <table>
+            <thead><tr><th>Критерий</th><th>РОЛЬФ</th><th>Major</th><th>АвтоГЕРМЕС</th><th>АвтоГАНЗА</th><th>МАС</th><th>Центральный</th></tr></thead>
+            <tbody>
+                <tr><td>Видимость в поиске</td><td class="best">10</td><td>10</td><td>8</td><td>6</td><td>7</td><td>6</td></tr>
+                <tr><td>Качество отзывов (~)</td><td>9</td><td>8</td><td>8</td><td>6</td><td>8</td><td>7</td></tr>
+                <tr><td>Визуальный дизайн</td><td class="best">9</td><td>6</td><td>8</td><td>6</td><td>8</td><td>4</td></tr>
+                <tr><td>Мобильная адаптивность</td><td>9</td><td>7</td><td>8</td><td>7</td><td>8</td><td>6</td></tr>
+                <tr><td>Глубина контента</td><td>9</td><td class="best">10</td><td>9</td><td>6</td><td>8</td><td>8</td></tr>
+                <tr><td>Соц-доказательства</td><td>8</td><td>8</td><td>8</td><td>6</td><td class="best">9</td><td>6</td></tr>
+                <tr><td>CTA-стратегия</td><td>8</td><td>8</td><td>9</td><td>8</td><td class="best">9</td><td>6</td></tr>
+                <tr><td>Скорость / стабильность</td><td>7</td><td>6</td><td>7</td><td>8</td><td>8</td><td>6</td></tr>
+                <tr class="client"><td>Среднее</td><td>8.6</td><td>7.9</td><td>8.1</td><td>6.6</td><td>8.1</td><td>6.1</td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <!-- SEO landscape -->
+    <section>
+        <div class="section-head"><span class="section-num">04</span><h2 class="section-title">SEO-ландшафт ниши</h2></div>
+        <div class="card">
+            <p><strong>За что борются лидеры:</strong> «купить новый автомобиль Москва», «авто в кредит у дилера», «китайские автомобили в наличии», «трейд-ин Москва», «[марка] [модель] цена/наличие».</p>
+            <p><strong>Возможности и пробелы для Центрального:</strong></p>
+            <ul class="bullet-list">
+                <li><span class="bullet-emoji">🎯</span>Длинный хвост по марке+модели+комплектации уже есть в структуре — усилить уникальными мета-тегами и schema (Vehicle, Offer, AutoDealer).</li>
+                <li><span class="bullet-emoji">🎯</span>«Авто из Китая в Москве» — растущий, недоиспользованный кластер; вынести в отдельный раздел/лендинг.</li>
+                <li><span class="bullet-emoji">🎯</span>Доверие-контент: «диагностика 38 пунктов», «рейтинг состояния авто» — уникальный фактор, который никто из конкурентов так не оформляет.</li>
+                <li><span class="bullet-emoji">🎯</span>Локальное SEO: «автосалон на Дмитровском шоссе», карточка организации, отзывы — усилить LocalBusiness schema.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Patterns -->
+    <section>
+        <div class="section-head"><span class="section-num">05</span><h2 class="section-title">Паттерны топ-10%</h2></div>
+        <div class="card brand-rule">
+            <ul class="bullet-list" style="font-size:0.95rem">
+                <li><span class="bullet-emoji">1️⃣</span><span><strong>Современная дисплейная типографика + воздух.</strong> Лидеры ушли от плотных таблиц к редакторским блокам (РОЛЬФ — Unbounded, МАС — Roboto Flex).</span></li>
+                <li><span class="bullet-emoji">2️⃣</span><span><strong>Квантифицированный trust-стек над сгибом.</strong> «Одобрение 95%, кредит от 4.9%, 100+ в наличии» — цифры доверия сразу.</span></li>
+                <li><span class="bullet-emoji">3️⃣</span><span><strong>Параметрический подбор как герой.</strong> Путь к выбору авто прямо в первом экране.</span></li>
+                <li><span class="bullet-emoji">4️⃣</span><span><strong>Промо-мерчандайзинг с выгодой в ₽.</strong> Каждый оффер измерим деньгами + госпрограммы.</span></li>
+                <li><span class="bullet-emoji">5️⃣</span><span><strong>«Авто из Китая» как отдельная герой-категория.</strong> Рынок сместился — лидеры выносят это в топ.</span></li>
+            </ul>
+            <div class="tag-row">
+                <span class="tag">Типографика</span><span class="tag">Trust над сгибом</span><span class="tag">Подбор-герой</span><span class="tag">Выгода в ₽</span><span class="tag">China cars</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended direction -->
+    <section>
+        <div class="section-head"><span class="section-num">06</span><h2 class="section-title">Рекомендованное направление дизайна</h2></div>
+        <div class="card">
+            <p><strong>Палитра.</strong> Сохранить фирменный красный <span style="color:var(--brand);font-weight:600">#b71c1c</span> как ядро бренда, но облагородить: глубокий тёмный «премиальный» фон + воздух (приём РОЛЬФ), красный — как акцент действия и энергии, а не заливка.</p>
+            <div class="swatches" style="margin:1rem 0 1.4rem">
+                <div class="swatch" style="background:#b71c1c"><span>#b71c1c</span></div>
+                <div class="swatch" style="background:#f0474e"><span>#f0474e</span></div>
+                <div class="swatch" style="background:#141414"><span>#141414</span></div>
+                <div class="swatch" style="background:#f5f3f0"><span>#f5f3f0</span></div>
+                <div class="swatch" style="background:#388e3c"><span>#388e3c</span></div>
+            </div>
+            <p><strong>Типографика.</strong> Дисплейный гротеск для заголовков (в духе Unbounded) + Inter/Roboto для текста — мост между премиальностью лидеров и узнаваемостью бренда.</p>
+            <p><strong>Структура и анимация.</strong> Hero с местом под 3D-авто и scroll-сторителлингом; trust-стек с цифрами над сгибом (23 года · 38 пунктов · кредит от 3.5% · взнос 0% · резерв 24ч); «Авто из Китая» как отдельная анимированная сцена; параллакс и микро-интеракции уровня Apple/Stripe.</p>
+            <p><strong>Чего избегать:</strong> утилитарный «гипермаркет» без иерархии (Major), агрессивное давление оффером без премиальности (АвтоГАНЗА), перегруз баннерами в ущерб скорости.</p>
+            <div class="callout">
+                <p>Следующий шаг — <strong>Build Brief</strong>: точная карта страниц, контент-фреймворк и плейбук конверсии. Затем — сборка премиального сайта со scroll-анимацией.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Автосалон «Центральный» · Конкурентный анализ · 15 июня 2026 · Подготовлено через навык Website Intelligence</p>
+    </footer>
+
+</div>
+</body>
+</html>
